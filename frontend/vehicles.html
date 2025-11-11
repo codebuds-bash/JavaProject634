@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium vehicle rental service with the latest models and exceptional customer service"
+    />
+    <title>AutoFleet | Premium Vehicle Rentals | Ride the Future</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/vehicle.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Top Announcement Bar (optional, for full consistency) -->
+    <div class="announcement-bar">
+      <p>
+        ✨Summer Special: Get 15% off all luxury rentals for bookings made in
+        July
+      </p>
+    </div>
+
+    <!-- Main Navigation copied from index.html -->
+    <header class="navbar">
+      <div class="container">
+        <div class="logo-container">
+          <a href="index.html" class="logo">
+            <img
+              src="images/autofleet-logo.svg"
+              alt="AutoFleet Logo"
+              width="180"
+            />
+            <span class="sr-only">AutoFleet</span>
+          </a>
+        </div>
+        <nav class="main-nav">
+          <ul>
+            <li>
+              <a href="vehicles.html"><i class="fas fa-car"></i> Vehicles</a>
+            </li>
+            <li>
+              <a href="locations.html"
+                ><i class="fas fa-map-marker-alt"></i> Locations</a
+              >
+            </li>
+            <li>
+              <a href="services.html"
+                ><i class="fas fa-concierge-bell"></i> Services</a
+              >
+            </li>
+            <li>
+              <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+            </li>
+            <li>
+              <a href="contact.html"
+                ><i class="fas fa-phone-alt"></i> Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="nav-actions">
+          <a href="login.html" class="btn-login">
+            <i class="fas fa-user"></i> Sign In
+          </a>
+          <a href="booking.html" class="btn-primary">Book Now</a>
+        </div>
+        <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Page Title and Subtitle -->
+    <div class="container">
+      <h1><i class="fas fa-car"></i> AutoFleet Vehicle Listing</h1>
+      <p class="subtitle">Choose from our premium selection of vehicles</p>
+    </div>
+
+    <main class="main-content">
+      <div class="container">
+        <!-- 🔍 Filter Options -->
+        <section class="filter-section">
+          <div class="filters">
+            <div class="filter-group">
+              <label for="typeFilter">Vehicle Type</label>
+              <select id="typeFilter">
+                <option value="">All Types</option>
+                <option value="SUV">SUV</option>
+                <option value="Sedan">Sedan</option>
+                <option value="Sports Car">Sports Car</option>
+                <option value="Van">Van</option>
+                <option value="Pickup">Pickup</option>
+                <option value="Electric">Electric</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="categoryFilter">Category</label>
+              <select id="categoryFilter">
+                <option value="">All Categories</option>
+                <option value="Luxury">Luxury</option>
+                <option value="Premium">Premium</option>
+                <option value="Economy">Economy</option>
+                <option value="Family">Family</option>
+                <option value="Utility">Utility</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="priceFilter">Price Range</label>
+              <select id="priceFilter">
+                <option value="">Any Price</option>
+                <option value="0-2000">Under ₹2,000</option>
+                <option value="2000-3000">₹2,000 - ₹3,000</option>
+                <option value="3000-4000">₹3,000 - ₹4,000</option>
+                <option value="4000-5000">₹4,000 - ₹5,000</option>
+                <option value="5000+">₹5,000+</option>
+              </select>
+            </div>
+
+            <div class="filter-group checkbox-group">
+              <input type="checkbox" id="availableFilter" checked />
+              <label for="availableFilter">Show only available</label>
+            </div>
+
+            <button id="resetFilters" class="btn-secondary">
+              <i class="fas fa-undo"></i> Reset
+            </button>
+          </div>
+        </section>
+
+        <!-- 📊 Results Summary -->
+        <div class="results-summary">
+          <p id="resultsCount">Loading vehicles...</p>
+          <div class="sort-options">
+            <label for="sortBy">Sort by:</label>
+            <select id="sortBy">
+              <option value="featured">Featured</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="name-asc">Name: A-Z</option>
+              <option value="name-desc">Name: Z-A</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 🚙 Vehicle List -->
+        <div id="vehicleContainer" class="vehicle-container">
+          <!-- Loading State -->
+          <div class="loading-state">
+            <div class="spinner"></div>
+            <p>Loading our premium vehicles...</p>
+          </div>
+        </div>
+
+        <!-- 📱 Mobile Filter Button -->
+        <button id="mobileFilterBtn" class="mobile-filter-btn">
+          <i class="fas fa-filter"></i> Filters
+        </button>
+      </div>
+    </main>
+
+    <!-- 🛠️ JavaScript Links -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.21/lodash.min.js"></script>
+
+    <script type="module" src="js/vehicles.js"></script>
+
+    <!-- Modernizr for feature detection -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+
+    <!-- Google Analytics (example) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "GA_MEASUREMENT_ID");
+    </script>
+    
+  </body>
+</html>

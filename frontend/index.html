@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium vehicle rental service with the latest models and exceptional customer service"
+    />
+    <title>AutoFleet | Premium Vehicle Rentals | Ride the Future</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+      <p>
+        ✨Summer Special: Get 15% off all luxury rentals for bookings made in
+        July
+      </p>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="navbar">
+      <div class="container">
+        <div class="logo-container">
+          <a href="index.html" class="logo">
+            <h1 >AutoFleet</h1>
+          </a>
+        </div>
+
+        <nav class="main-nav">
+          <ul>
+            <li>
+              <a href="vehicles.html"><i class="fas fa-car"></i> Vehicles</a>
+            </li>
+            <li>
+              <a href="locations.html"
+                ><i class="fas fa-map-marker-alt"></i> Locations</a
+              >
+            </li>
+            <li>
+              <a href="services.html"
+                ><i class="fas fa-concierge-bell"></i> Services</a
+              >
+            </li>
+            <li>
+              <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+            </li>
+            <li>
+              <a href="contact.html"
+                ><i class="fas fa-phone-alt"></i> Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="login.html" class="btn-login"
+            ><i class="fas fa-user"></i> Sign In</a
+          >
+          <a href="booking.html" class="btn-primary">Book Now</a>
+        </div>
+
+        <button class="mobile-menu-toggle" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-background">
+        <video autoplay muted loop playsinline>
+          <source src="images/hero-video.mp4" type="video/mp4" />
+          <img src="images/hero-fallback.jpg" alt="Luxury vehicles lineup" />
+        </video>
+        <div class="overlay"></div>
+      </div>
+
+      <div class="container hero-flex">
+        <div class="hero-content glass">
+          <div class="badge">Premium Selection</div>
+          <h1>Ride in Style, Drive with Confidence</h1>
+          <p class="subtitle">
+            Your perfect ride is just a click away. Choose from our fleet of
+            premium vehicles with all-inclusive pricing and 24/7 support.
+          </p>
+
+          <div class="hero-actions">
+            <a href="vehicles.html" class="cta-button">
+              Explore Vehicles <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#how-it-works" class="cta-secondary">
+              How It Works <i class="fas fa-play-circle"></i>
+            </a>
+          </div>
+
+          <div class="hero-features">
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>No Hidden Fees</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-shield-alt"></i>
+              <span>Full Insurance</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-clock"></i>
+              <span>24/7 Support</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-search">
+          <div class="search-card">
+            <h3>Find Your Perfect Ride</h3>
+            <form class="search-form">
+              <div class="form-group">
+                <label for="pickup-location"
+                  ><i class="fas fa-map-marker-alt"></i> Pickup Location</label
+                >
+                <select id="pickup-location">
+                  <option value="">Select location</option>
+                  <option value="delhi">Delhi</option>
+                  <option value="mumbai">Mumbai</option>
+                  <option value="bengaluru">Bengaluru</option>
+                  <option value="chennai">Chennai</option>
+                  <option value="kolkata">Kolkata</option>
+                  <option value="hyderabad">Hyderabad</option>
+                  <option value="pune">Pune</option>
+                  <option value="chandigarh">Chandigarh</option>
+                  <option value="gurugram">Gurugram</option>
+                  <option value="ahmedabad">Ahmedabad</option>
+                  <option value="jaipur">Jaipur</option>
+                  <option value="goa">Goa</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="pickup-date"
+                    ><i class="fas fa-calendar-alt"></i> Pickup Date</label
+                  >
+                  <input type="date" id="pickup-date" />
+                </div>
+                <div class="form-group">
+                  <label for="return-date"
+                    ><i class="fas fa-calendar-alt"></i> Return Date</label
+                  >
+                  <input type="date" id="return-date" />
+                </div>
+              </div>
+
+              <button type="submit" class="search-button">
+                Search Vehicles <i class="fas fa-search"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Vehicles Section -->
+    <section class="featured-vehicles">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Featured Fleet</h2>
+          <p>Handpicked selection of premium vehicles</p>
+          <a href="vehicles.html" class="view-all"
+            >View All <i class="fas fa-chevron-right"></i
+          ></a>
+        </div>
+
+        <div class="vehicle-grid">
+          <div class="vehicle-card">
+            <div class="vehicle-badge">Most Popular</div>
+            <div class="vehicle-image">
+              <img
+                src="https://img.autocarindia.com/ExtraImages/20201007020644_harrier-dark.jpg?w=700&c=1"
+                alt="Tata Harrier"
+              />
+              <div class="vehicle-overlay">
+                <button class="quick-view">Quick View</button>
+              </div>
+            </div>
+            <div class="vehicle-details">
+              <h3>Tata Harrier</h3>
+              <div class="vehicle-specs">
+                <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                <span><i class="fas fa-user-friends"></i> 5 seats</span>
+                <span><i class="fas fa-tachometer-alt"></i> 170kmph</span>
+              </div>
+              <div class="vehicle-pricing">
+                <div class="price">
+                  <span class="amount">&#8377;3,499</span>
+                  <span class="period">/day</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="vehicle-card">
+            <div class="vehicle-badge">Luxury</div>
+            <div class="vehicle-image">
+              <img
+                src="https://media.assettype.com/evoindia/2021-08/1c32d636-7de7-4af3-a631-3a89fa2bbba1/xuv700hero.jpeg"
+                alt="Mahindra XUV700"
+              />
+              <div class="vehicle-overlay">
+                <button class="quick-view">Quick View</button>
+              </div>
+            </div>
+            <div class="vehicle-details">
+              <h3>Mahindra XUV700</h3>
+              <div class="vehicle-specs">
+                <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                <span><i class="fas fa-user-friends"></i> 7 seats</span>
+                <span><i class="fas fa-tachometer-alt"></i> 200kmph</span>
+              </div>
+              <div class="vehicle-pricing">
+                <div class="price">
+                  <span class="amount">&#8377;4,299</span>
+                  <span class="period">/day</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="vehicle-card">
+            <div class="vehicle-badge">SUV</div>
+            <div class="vehicle-image">
+              <img
+                src="https://motoringworld.in/wp-content/uploads/2022/05/Toyota-Fortuner-GR-S-front-profile-1.jpg"
+                alt="Toyota Fortuner"
+              />
+              <div class="vehicle-overlay">
+                <button class="quick-view">Quick View</button>
+              </div>
+            </div>
+            <div class="vehicle-details">
+              <h3>Toyota Fortuner</h3>
+              <div class="vehicle-specs">
+                <span><i class="fas fa-gas-pump"></i> Diesel</span>
+                <span><i class="fas fa-user-friends"></i> 7 seats</span>
+                <span><i class="fas fa-snowflake"></i> AWD</span>
+              </div>
+              <div class="vehicle-pricing">
+                <div class="price">
+                  <span class="amount">&#8377;5,499</span>
+                  <span class="period">/day</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="vehicle-card">
+            <div class="vehicle-badge">Electric</div>
+            <div class="vehicle-image">
+              <img
+                src="https://stimg.cardekho.com/images/carexteriorimages/320x224/Tata/Nexon-EV/11024/1751559329298/front-left-side-47.jpg"
+                alt="Tata Nexon EV"
+              />
+              <div class="vehicle-overlay">
+                <button class="quick-view">Quick View</button>
+              </div>
+            </div>
+            <div class="vehicle-details">
+              <h3>Tata Nexon EV</h3>
+              <div class="vehicle-specs">
+                <span><i class="fas fa-bolt"></i> Electric</span>
+                <span><i class="fas fa-user-friends"></i> 5 seats</span>
+                <span><i class="fas fa-tachometer-alt"></i> 120kmph</span>
+              </div>
+              <div class="vehicle-pricing">
+                <div class="price">
+                  <span class="amount">&#8377;2,999</span>
+                  <span class="period">/day</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Added Swift -->
+          <div class="vehicle-card">
+            <div class="vehicle-badge">Hatchback</div>
+            <div class="vehicle-image">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpAyI_uKszKlzjEuQSU-iIuddSmADGd1TuYg&s"
+                alt="Maruti Suzuki Swift"
+              />
+              <div class="vehicle-overlay">
+                <button class="quick-view">Quick View</button>
+              </div>
+            </div>
+            <div class="vehicle-details">
+              <h3>Maruti Suzuki Swift</h3>
+              <div class="vehicle-specs">
+                <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                <span><i class="fas fa-user-friends"></i> 5 seats</span>
+                <span><i class="fas fa-tachometer-alt"></i> 160kmph</span>
+              </div>
+              <div class="vehicle-pricing">
+                <div class="price">
+                  <span class="amount">&#8377;1,799</span>
+                  <span class="period">/day</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Added Honda City -->
+          <div class="vehicle-card">
+            <div class="vehicle-badge">Sedan</div>
+            <div class="vehicle-image">
+              <img
+                src="https://media.assettype.com/evoindia/2019-11/e79a0413-f719-42fb-a09d-5eebb4400f13/Honda_city_PNG_image_2.png"
+                alt="Honda City"
+              />
+              <div class="vehicle-overlay">
+                <button class="quick-view">Quick View</button>
+              </div>
+            </div>
+            <div class="vehicle-details">
+              <h3>Honda City</h3>
+              <div class="vehicle-specs">
+                <span><i class="fas fa-gas-pump"></i> Petrol</span>
+                <span><i class="fas fa-user-friends"></i> 5 seats</span>
+                <span><i class="fas fa-tachometer-alt"></i> 180kmph</span>
+              </div>
+              <div class="vehicle-pricing">
+                <div class="price">
+                  <span class="amount">&#8377;2,499</span>
+                  <span class="period">/day</span>
+                </div>
+                <button class="btn-book">Book Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <h2>How AutoFleet Works</h2>
+          <p>Renting a premium vehicle has never been easier</p>
+        </div>
+
+        <div class="steps-container">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-icon">
+              <i class="fas fa-search-location"></i>
+            </div>
+            <h3>Choose Your Vehicle</h3>
+
+            <p>
+              Browse our extensive fleet and select the perfect vehicle for your
+              needs.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-icon">
+              <i class="fas fa-calendar-check"></i>
+            </div>
+            <h3>Select Dates & Location</h3>
+            <p>
+              Pick your rental dates and preferred pickup location from our
+              nationwide network.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-icon">
+              <i class="fas fa-file-signature"></i>
+            </div>
+            <h3>Complete Booking</h3>
+            <p>
+              Securely book online in minutes with our simple checkout process.
+            </p>
+          </div>
+
+          <div class="step">
+            <div class="step-number">4</div>
+            <div class="step-icon">
+              <i class="fas fa-car-side"></i>
+            </div>
+            <h3>Enjoy Your Ride</h3>
+            <p>Pick up your vehicle and hit the road with confidence.</p>
+          </div>
+        </div>
+
+        <div class="video-container">
+          <div class="video-wrapper">
+            <div
+              class="video-placeholder"
+              style="
+                position: relative;
+                padding-bottom: 56.25%;
+                height: 0;
+                overflow: hidden;
+              "
+            >
+              <iframe
+                src="https://www.youtube.com/embed/QKymbvskLT8?si=U2I_r6Ud3mxXz69i"
+                title="How AutoFleet Works"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+                style="
+                  position: absolute;
+                  top: 0;
+                  left: 0;
+                  width: 100%;
+                  height: 100%;
+                "
+              >
+              </iframe>
+            </div>
+            <div class="video-caption">
+              <p>Watch our 2-minute guide to renting with AutoFleet</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Customers Say</h2>
+          <p>Rated 4.9/5 from over 2,500 reviews</p>
+        </div>
+
+        <div class="testimonial-slider">
+          <div class="testimonial-card">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "The Tata Harrier was in pristine condition and the pickup process
+              was seamless. AutoFleet made my business trip in Mumbai much more
+              enjoyable!"
+            </p>
+            <div class="customer-info">
+              <img
+                src="https://media.assettype.com/deccanherald%2F2024-09-04%2Fb6cqygi4%2FAmit%20Shah?w=undefined&auto=format%2Ccompress&fit=max"
+                alt="Amit Shah"
+                class="customer-avatar"
+              />
+              <div>
+                <h4>Amit Shah</h4>
+                <p class="customer-location">Mumbai, Maharashtra</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">
+              "I rented the Mahindra XUV700 for a family trip to Goa and was
+              blown away by the service. The vehicle was delivered to my hotel
+              exactly on time."
+            </p>
+            <div class="customer-info">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKqIg3pZGnGVuDbO7piYwe2EBzDMOcMohDv5sIWQ-tnD7ruRla"
+                alt="Narendra D. modi"
+                class="customer-avatar"
+              />
+              <div>
+                <h4>Narendra D. modi</h4>
+                <p class="customer-location">Goa</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <p class="testimonial-text">
+              "As a frequent renter, AutoFleet stands out for their transparency
+              and excellent customer support. No hidden fees like other
+              companies."
+            </p>
+            <div class="customer-info">
+              <img
+                src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcTSvIDS_M5iPfNmGrtHIqaeGF2K2N6YleReqLRnIZ0MgzOkRkTcjHwh-iNkhrMfj9LvAPHAP7WZFiP2PI4"
+                alt="Rahul D."
+                class="customer-avatar"
+              />
+              <div>
+                <h4>Rahul Gandhi</h4>
+                <p class="customer-location">Bangalore, Karnataka</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section class="membership">
+      <div class="container">
+        <div class="membership-content">
+          <div class="membership-text">
+            <h2>Join AutoFleet Elite</h2>
+            <p>Unlock exclusive benefits with our premium membership program</p>
+            <ul class="benefits-list">
+              <li><i class="fas fa-check-circle"></i> 10% off all rentals</li>
+              <li>
+                <i class="fas fa-check-circle"></i> Priority vehicle selection
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Complimentary upgrades
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Free additional driver
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i> Dedicated concierge service
+              </li>
+            </ul>
+            <button class="btn-membership">Learn More</button>
+          </div>
+          <div class="membership-card">
+            <div class="card-inner">
+              <div class="card-header">
+                <h3>Elite Membership</h3>
+                <p>&#8377;7999/year</p>
+              </div>
+              <div class="card-body">
+                <div class="savings-badge">
+                  <span>Save &#8377;30000+ annually</span>
+                </div>
+                <div class="card-feature">
+                  <i class="fas fa-clock"></i>
+                  <span>Faster check-in at all locations</span>
+                </div>
+                <div class="card-feature">
+                  <i class="fas fa-percentage"></i>
+                  <span>Exclusive discounts on premium vehicles</span>
+                </div>
+                <div class="card-feature">
+                  <i class="fas fa-gem"></i>
+                  <span>VIP customer support</span>
+                </div>
+              </div>
+              <div class="card-footer">
+                <button class="btn-join">Join Now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+      <div class="container">
+        <div class="section-header">
+          <h2>Frequently Asked Questions</h2>
+          <p>Find answers to common questions about our service</p>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question">
+              What are your requirements to rent a vehicle?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                To rent with AutoFleet, you must be at least 25 years old with a
+                valid driver's license and major credit card. Some premium
+                vehicles may have additional requirements. International renters
+                must present a valid passport and international driver's permit.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              What is included in the rental price?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Our all-inclusive pricing includes: basic liability coverage,
+                collision damage waiver, unlimited mileage, roadside assistance,
+                and all applicable taxes. Additional options like premium
+                insurance coverage or GPS navigation can be added during
+                booking.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Can I modify or cancel my reservation?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, you can modify or cancel your reservation up to 24 hours
+                before your scheduled pickup time without penalty. Changes can
+                be made through your online account or by contacting our
+                customer service team.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              Do you offer one-way rentals?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We offer one-way rentals between select locations for an
+                additional fee. Please contact our reservations team for
+                availability and pricing for your specific route.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              What happens if I return the vehicle late?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We provide a 59-minute grace period. Returns after this period
+                will incur additional charges. If you anticipate being late,
+                please contact us immediately to discuss options and avoid
+                penalties.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-contact">
+          <p>Still have questions? Our team is available 24/7 to assist you.</p>
+          <a href="contact.html" class="btn-contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <div class="newsletter-text">
+            <h2>Stay in the Driver's Seat</h2>
+            <p>
+              Subscribe to receive exclusive offers, vehicle updates, and travel
+              tips
+            </p>
+          </div>
+          <form class="newsletter-form">
+            <div class="form-group">
+              <input
+                type="email"
+                placeholder="Enter your email address"
+                required
+              />
+              <button type="submit" class="btn-subscribe">Subscribe</button>
+            </div>
+            <div class="form-checkbox">
+              <input type="checkbox" id="consent" required />
+              <label for="consent"
+                >I agree to receive marketing communications from
+                AutoFleet</label
+              >
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-column">
+            <h4>AutoFleet</h4>
+            <p>
+              Premium vehicle rentals with exceptional service. Experience the
+              future of mobility with our curated fleet of luxury and
+              high-performance vehicles.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="vehicles.html">Our Fleet</a></li>
+              <li><a href="locations.html">Locations</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="faq.html">FAQs</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="terms.html">Terms & Conditions</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="insurance.html">Insurance Coverage</a></li>
+              <li><a href="roadside.html">Roadside Assistance</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Premium Drive, Beverly
+                Hills, CA 90210
+              </li>
+              <li>
+                <i class="fas fa-phone-alt"></i>
+                <a href="tel:+18005551234">1-800-555-1234</a>
+              </li>
+              <li>
+                <i class="fas fa-envelope"></i>
+                <a href="mailto:info@autofleet.com">info@autofleet.com</a>
+              </li>
+              <li><i class="fas fa-clock"></i> 24/7 Customer Support</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="payment-methods">
+            <span>We accept:</span>
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-amex"></i>
+            <i class="fab fa-cc-discover"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-cc-apple-pay"></i>
+          </div>
+
+          <div class="legal-links">
+            <p>&copy; 2025 AutoFleet Premium Rentals. All rights reserved.</p>
+            <div>
+              <a href="sitemap.html">Sitemap</a>
+              <a href="accessibility.html">Accessibility</a>
+              <a href="legal.html">Legal</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav">
+      <a href="vehicles.html" class="mobile-nav-item">
+        <i class="fas fa-car"></i>
+        <span>Vehicles</span>
+      </a>
+      <a href="booking.html" class="mobile-nav-item">
+        <i class="fas fa-calendar-alt"></i>
+        <span>Book</span>
+      </a>
+      <a href="locations.html" class="mobile-nav-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Locations</span>
+      </a>
+      <a href="account.html" class="mobile-nav-item">
+        <i class="fas fa-user"></i>
+        <span>Account</span>
+      </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  </body>
+</html>
